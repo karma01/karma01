@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="divider">
+  <style>
+    .run { animation: run 5s cubic-bezier(.6,0,.4,1) infinite; }
+    @keyframes run { from { transform: translateX(-320px); } to { transform: translateX(1240px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fafafa" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fafafa" stop-opacity=".9"/><stop offset="1" stop-color="#fafafa" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect y="11.5" width="1200" height="1" fill="#27272a"/>
+  <rect class="run" y="11" width="280" height="2" rx="1" fill="url(#g)"/>
+  <polygon points="605.2,15.0 600.0,18.0 594.8,15.0 594.8,9.0 600.0,6.0 605.2,9.0" fill="#0a0a0a" stroke="#52525b" stroke-width="1.2"/>
+</svg>

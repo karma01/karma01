@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t">
+  <title id="t">whoami, now, and the games you can play</title>
+  <style>
+    .ln { opacity: 0; animation: ln 16.0s infinite; }
+    @keyframes ln { 0% { opacity: 0; transform: translateY(6px); } 3% { opacity: 1; transform: none; }
+                    88% { opacity: 1; } 94%, 100% { opacity: 0; } }
+    .fadeall { animation: fadeall 16.0s infinite; }
+    @keyframes fadeall { 0%, 88% { opacity: 1; } 94%, 100% { opacity: 0; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    
+    @keyframes c0-clip { 0% { transform: scaleX(0); } 3.750% { transform: scaleX(0); animation-timing-function: steps(6, end); } 8.750% { transform: scaleX(1); } 92.500% { transform: scaleX(1); animation-timing-function: steps(6, end); } 92.500% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    @keyframes c0-cur { 0% { transform: translateX(0); opacity: 0; } 3.688% { transform: translateX(0); opacity: 0; } 3.750% { transform: translateX(0); opacity: 1; animation-timing-function: steps(6, end); } 8.750% { transform: translateX(57.599999999999994px); opacity: 1; } 92.500% { transform: translateX(57.599999999999994px); opacity: 1; animation-timing-function: steps(6, end); } 92.500% { transform: translateX(0); opacity: 1; } 95.000% { transform: translateX(0); opacity: 0; } 100% { transform: translateX(0); opacity: 0; } }
+    .c0-clip { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
+                   animation: c0-clip 16.0s infinite; }
+    .c0-cur { opacity: 0; animation: c0-cur 16.0s infinite; }
+    @keyframes c2-clip { 0% { transform: scaleX(0); } 14.375% { transform: scaleX(0); animation-timing-function: steps(10, end); } 19.375% { transform: scaleX(1); } 92.500% { transform: scaleX(1); animation-timing-function: steps(10, end); } 92.500% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    @keyframes c2-cur { 0% { transform: translateX(0); opacity: 0; } 14.312% { transform: translateX(0); opacity: 0; } 14.375% { transform: translateX(0); opacity: 1; animation-timing-function: steps(10, end); } 19.375% { transform: translateX(96.0px); opacity: 1; } 92.500% { transform: translateX(96.0px); opacity: 1; animation-timing-function: steps(10, end); } 92.500% { transform: translateX(0); opacity: 1; } 95.000% { transform: translateX(0); opacity: 0; } 100% { transform: translateX(0); opacity: 0; } }
+    .c2-clip { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
+                   animation: c2-clip 16.0s infinite; }
+    .c2-cur { opacity: 0; animation: c2-cur 16.0s infinite; }
+    @keyframes c4-clip { 0% { transform: scaleX(0); } 25.000% { transform: scaleX(0); animation-timing-function: steps(21, end); } 30.000% { transform: scaleX(1); } 92.500% { transform: scaleX(1); animation-timing-function: steps(21, end); } 92.500% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    @keyframes c4-cur { 0% { transform: translateX(0); opacity: 0; } 24.938% { transform: translateX(0); opacity: 0; } 25.000% { transform: translateX(0); opacity: 1; animation-timing-function: steps(21, end); } 30.000% { transform: translateX(201.6px); opacity: 1; } 92.500% { transform: translateX(201.6px); opacity: 1; animation-timing-function: steps(21, end); } 92.500% { transform: translateX(0); opacity: 1; } 95.000% { transform: translateX(0); opacity: 0; } 100% { transform: translateX(0); opacity: 0; } }
+    .c4-clip { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
+                   animation: c4-clip 16.0s infinite; }
+    .c4-cur { opacity: 0; animation: c4-cur 16.0s infinite; }
+    @keyframes c6-clip { 0% { transform: scaleX(0); } 35.625% { transform: scaleX(0); animation-timing-function: steps(25, end); } 40.625% { transform: scaleX(1); } 92.500% { transform: scaleX(1); animation-timing-function: steps(25, end); } 92.500% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    @keyframes c6-cur { 0% { transform: translateX(0); opacity: 0; } 35.562% { transform: translateX(0); opacity: 0; } 35.625% { transform: translateX(0); opacity: 1; animation-timing-function: steps(25, end); } 40.625% { transform: translateX(240.0px); opacity: 1; } 92.500% { transform: translateX(240.0px); opacity: 1; animation-timing-function: steps(25, end); } 92.500% { transform: translateX(0); opacity: 1; } 95.000% { transform: translateX(0); opacity: 0; } 100% { transform: translateX(0); opacity: 0; } }
+    .c6-clip { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
+                   animation: c6-clip 16.0s infinite; }
+    .c6-cur { opacity: 0; animation: c6-cur 16.0s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x=".75" y=".75" width="1198.5" height="328.5" rx="16" fill="#0a0a0a" stroke="#27272a" stroke-width="1.5"/>
+  <path d="M1 46 H1199" stroke="#27272a" stroke-width="1.5"/>
+  <circle cx="30" cy="24" r="6" fill="#3f3f46"/><circle cx="52" cy="24" r="6" fill="#3f3f46"/><circle cx="74" cy="24" r="6" fill="#3f3f46"/>
+  <text x="600.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="13" fill="#71717a">karma@kathmandu: ~</text>
+  <text class="ln" style="animation-delay:0.60s" x="44" y="98" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#71717a">$</text><g class="fadeall">
+    <clipPath id="c0-c"><rect class="c0-clip" x="66" y="82" width="57.599999999999994" height="24"/></clipPath>
+    <text x="66" y="98" textLength="57.599999999999994" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace"
+          font-size="16" fill="#fafafa" clip-path="url(#c0-c)" xml:space="preserve">whoami</text></g><text class="ln" style="animation-delay:1.75s" x="66" y="129" textLength="537.6" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#a1a1aa" xml:space="preserve">pawan sharma · game dev team lead · kathmandu (utc+5:45)</text><text class="ln" style="animation-delay:2.30s" x="44" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#71717a">$</text><g class="fadeall">
+    <clipPath id="c2-c"><rect class="c2-clip" x="66" y="144" width="96.0" height="24"/></clipPath>
+    <text x="66" y="160" textLength="96.0" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace"
+          font-size="16" fill="#fafafa" clip-path="url(#c2-c)" xml:space="preserve">cat now.md</text></g><text class="ln" style="animation-delay:3.45s" x="66" y="191" textLength="950.4" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#a1a1aa" xml:space="preserve">leading nova: one unity 6 codebase · 3 operator brands · 30+ slot titles · real-time 4-player rooms</text><text class="ln" style="animation-delay:4.00s" x="44" y="222" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#71717a">$</text><g class="fadeall">
+    <clipPath id="c4-c"><rect class="c4-clip" x="66" y="206" width="201.6" height="24"/></clipPath>
+    <text x="66" y="222" textLength="201.6" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace"
+          font-size="16" fill="#fafafa" clip-path="url(#c4-c)" xml:space="preserve">ls ~/games --playable</text></g><text class="ln" style="animation-delay:5.15s" x="66" y="253" textLength="700.8" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#fafafa" xml:space="preserve">doodle-knights   hex-crash-arena   synthstorm   recoil   neon-stunt-rider</text><text class="ln" style="animation-delay:5.70s" x="44" y="284" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="16" fill="#71717a">$</text><g class="fadeall">
+    <clipPath id="c6-c"><rect class="c6-clip" x="66" y="268" width="240.0" height="24"/></clipPath>
+    <text x="66" y="284" textLength="240.0" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace"
+          font-size="16" fill="#fafafa" clip-path="url(#c6-c)" xml:space="preserve">open pawansharma01.com.np</text>
+    <g class="c6-cur"><rect class="blink" x="68" y="270.9" width="2" height="16.3" fill="#fafafa"/></g></g>
+</svg>

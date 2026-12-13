@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="All games on pawansharma01.com.np">
+  <style>
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 20s linear infinite; }
+    .spin.rev { animation-duration: 12s; animation-direction: reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .core { transform-box: fill-box; transform-origin: center; animation: core 2.8s ease-in-out infinite; }
+    @keyframes core { 0%, 100% { transform: scale(.8); opacity: .5; } 50% { transform: scale(1); opacity: 1; } }
+    .arrow { animation: nudge 1.6s ease-in-out infinite; }
+    @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(8px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="638" height="358" rx="18" fill="#0a0a0a" stroke="#3f3f46" stroke-width="2"/>
+  <polygon class="spin" points="549.7,211.0 470.0,257.0 390.3,211.0 390.3,119.0 470.0,73.0 549.7,119.0" fill="none" stroke="#3f3f46" stroke-width="1.5"/>
+  <polygon class="spin rev" points="525.4,197.0 470.0,229.0 414.6,197.0 414.6,133.0 470.0,101.0 525.4,133.0" fill="none" stroke="#fafafa" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 9"/>
+  <polygon class="core" points="490.8,177.0 470.0,189.0 449.2,177.0 449.2,153.0 470.0,141.0 490.8,153.0" fill="#fafafa"/>
+  <text x="26" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#71717a">PORTFOLIO</text>
+  <text x="26" y="334" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#fafafa">Play them all</text>
+  <g class="arrow"><path d="M262 322 h22 m-8 -8 l8 8 l-8 8" fill="none" stroke="#fafafa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
