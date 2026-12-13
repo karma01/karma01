@@ -31,31 +31,33 @@
       <sub>Draw a vehicle for your knight and joust rivals off their ride. Published on CrazyGames.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.pawansharma01.com.np/games/hex-crash-arena/"><img src="assets/card-hex-crash-arena.png" width="100%" alt="Hex Crash Arena"></a>
-      <sub>Ram rival cars off a hex-tile arena. Host-as-server online rooms, generated art and audio.</sub>
+      <a href="https://www.crazygames.com/game/black-tide-pirates"><img src="assets/card-black-tide-pirates.png" width="100%" alt="Black Tide Pirates"></a>
+      <sub>Sail, sink rival captains with auto-firing cannons and upgrade your ship in port. Published on CrazyGames.</sub>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.pawansharma01.com.np/games/hex-crash-arena/"><img src="assets/card-hex-crash-arena.png" width="100%" alt="Hex Crash Arena"></a>
+      <sub>Ram rival cars off a hex-tile arena. Host-as-server online rooms, generated art and audio.</sub>
+    </td>
     <td width="50%" valign="top">
       <a href="https://www.pawansharma01.com.np/games/neon-survivors/"><img src="assets/card-synthstorm.png" width="100%" alt="Synthstorm"></a>
       <sub>Synthwave roguelite survivors: 10 weapons with evolutions and GLSL shader effects.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://www.pawansharma01.com.np/games/recoil/"><img src="assets/card-recoil.png" width="100%" alt="Recoil"></a>
       <sub>No walk button: every shot throws your ragdoll the other way. Race AI bots or go free-for-all.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://www.pawansharma01.com.np/games/stunt-rider/"><img src="assets/card-stunt-rider.png" width="100%" alt="Neon Stunt Rider"></a>
       <sub>One-touch hover craft stunts: ramps, backflips and combos.</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://www.pawansharma01.com.np"><img src="assets/card-more.svg" width="100%" alt="All games on pawansharma01.com.np"></a>
-      <sub>Everything in one place, plus case studies on Nova and real-time multiplayer.</sub>
-    </td>
   </tr>
 </table>
+
+<p align="center"><a href="https://www.pawansharma01.com.np"><img src="assets/card-more.svg" width="48%" alt="All games on pawansharma01.com.np"></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
